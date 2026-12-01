@@ -1,0 +1,566 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description"
+          content="Explore the beautiful destinations, mountains, waterfalls and cultural attractions of Lesotho.">
+
+    <title>Destinations | Visit the Mountain Kingdom Lesotho</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+   
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <link rel="stylesheet" href="css/destinations.css">
+
+</head>
+
+<body class="destinations-page">
+
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top site-navbar">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                🌿 VISIT THE MOUNTAIN KINGDOM LESOTHO
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#siteNav"
+                    aria-controls="siteNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="siteNav">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="destinations.html">
+                            Destinations
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            Contact / Booking
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-2">
+                        <button class="btn btn-outline-success btn-sm"
+                                id="themeToggle"
+                                type="button">
+                            Switch theme
+                        </button>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <header class="page-hero">
+
+        <div class="container">
+
+            <p class="eyebrow">PLACES TO EXPLORE</p>
+
+            <h1>EXPLORE LESOTHO</h1>
+
+            <p>
+                Discover breathtaking mountains, beautiful waterfalls
+                and the rich culture of the Mountain Kingdom.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <main class="container section-space">
+
+
+
+        <section class="search-section mb-5">
+
+            <h2 class="section-title text-center">
+                Find Your Next Adventure
+            </h2>
+
+            <p class="text-center section-intro">
+                Explore the beautiful places of Lesotho.
+                Search or select a category to find your favourite destination.
+            </p>
+
+            <div class="row g-3 align-items-center mt-3">
+
+                <div class="col-md-6">
+
+                    <label class="visually-hidden" for="destinationSearch">
+                        Search destinations
+                    </label>
+
+                    <input id="destinationSearch"
+                           class="form-control form-control-lg"
+                           type="search"
+                           placeholder="Search destinations...">
+
+                </div>
+
+                <div class="col-md-6 d-flex flex-wrap gap-2"
+                     aria-label="Filter destinations">
+
+                    <button class="btn btn-filter active"
+                            data-filter="all">
+                        All
+                    </button>
+
+                    <button class="btn btn-filter"
+                            data-filter="nature">
+                        Nature
+                    </button>
+
+                    <button class="btn btn-filter"
+                            data-filter="adventure">
+                        Adventure
+                    </button>
+
+                    <button class="btn btn-filter"
+                            data-filter="culture">
+                        Culture
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="row g-4" id="destinationList">
+
+
+            <div class="col-sm-6 col-lg-4 destination-item"
+                 data-category="nature"
+                 data-name="maletsunyane falls waterfall">
+
+                <article class="tour-card h-100">
+
+                    <img src="fall.jpg"
+                         alt="Maletsunyane Falls waterfall">
+
+                    <div class="tour-content">
+
+                        <span class="badge rounded-pill">Nature</span>
+
+                        <h2>Maletsunyane Falls</h2>
+
+                        <p>
+                            DISCOVER MALETSUNYANE FALLS –
+                            WHERE NATURE MEETS ADVENTURE!
+                        </p>
+
+                        <a class="text-link"
+                           href="contact.html?destination=Maletsunyane%20Falls">
+                            Ask about a visit →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+
+            <div class="col-sm-6 col-lg-4 destination-item"
+                 data-category="nature"
+                 data-name="lesotho arch mountains landscape">
+
+                <article class="tour-card h-100">
+
+                    <img src="wall.jpg"
+                         alt="Scenic landscape in Lesotho">
+
+                    <div class="tour-content">
+
+                        <span class="badge rounded-pill">Nature</span>
+
+                        <h2>Lesotho Arch</h2>
+
+                        <p>
+                            VISIT LESOTHO AND EXPERIENCE THE
+                            BEAUTY OF NATURE AND BREATHTAKING LANDSCAPES.
+                        </p>
+
+                        <a class="text-link"
+                           href="contact.html?destination=Lesotho%20Arch">
+                            Ask about a visit →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="col-sm-6 col-lg-4 destination-item"
+                 data-category="adventure"
+                 data-name="sani pass mountains drive adventure">
+
+                <article class="tour-card h-100">
+
+                    <img src="sani.jpg"
+                         alt="Sani Pass mountain scenery">
+
+                    <div class="tour-content">
+
+                        <span class="badge rounded-pill">Adventure</span>
+
+                        <h2>Sani Pass</h2>
+
+                        <p>
+                            DISCOVER SANI PASS –
+                            A JOURNEY THROUGH BREATHTAKING
+                            MOUNTAINS AND UNFORGETTABLE ADVENTURE.
+                        </p>
+
+                        <a class="text-link"
+                           href="contact.html?destination=Sani%20Pass">
+                            Ask about a visit →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="col-sm-6 col-lg-4 destination-item"
+                 data-category="adventure"
+                 data-name="mohale dam water mountains">
+
+                <article class="tour-card h-100">
+
+                    <img src="mohale.jpg"
+                         alt="Mohale Dam and surrounding mountains">
+
+                    <div class="tour-content">
+
+                        <span class="badge rounded-pill">Adventure</span>
+
+                        <h2>Mohale Dam</h2>
+
+                        <p>
+                            DISCOVER MOHALE DAM –
+                            WHERE BEAUTIFUL NATURAL MOUNTAINS
+                            MEET THE POWER OF WATER!
+                        </p>
+
+                        <a class="text-link"
+                           href="contact.html?destination=Mohale%20Dam">
+                            Ask about a visit →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="col-sm-6 col-lg-4 destination-item"
+                 data-category="nature"
+                 data-name="katse dam water mountains">
+
+                <article class="tour-card h-100">
+
+                    <img src="cat.jpg"
+                         alt="Katse Dam and blue water">
+
+                    <div class="tour-content">
+
+                        <span class="badge rounded-pill">Nature</span>
+
+                        <h2>Katse Dam</h2>
+
+                        <p>
+                            DISCOVER KATSE DAM –
+                            WHERE ENGINEERING MEETS
+                            THE BEAUTY OF NATURE!
+                        </p>
+
+                        <a class="text-link"
+                           href="contact.html?destination=Katse%20Dam">
+                            Ask about a visit →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="col-sm-6 col-lg-4 destination-item"
+                 data-category="culture"
+                 data-name="thaba bosiu culture heritage history">
+
+                <article class="tour-card h-100">
+
+                    <img src="mountain.jpg"
+                         alt="Thaba-Bosiu mountain">
+
+                    <div class="tour-content">
+
+                        <span class="badge rounded-pill">Culture</span>
+
+                        <h2>Thaba-Bosiu</h2>
+
+                        <p>
+                            VISIT THABA-BOSIU –
+                            WHERE THE HISTORY, CULTURE
+                            AND PRIDE OF LESOTHO COME ALIVE!
+                        </p>
+
+                        <a class="text-link"
+                           href="contact.html?destination=Thaba-Bosiu">
+                            Ask about a visit →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+
+            <div class="col-sm-6 col-lg-4 destination-item"
+                 data-category="culture"
+                 data-name="kome caves cultural history">
+
+                <article class="tour-card h-100">
+
+                    <img src="kome.jpeg"
+                         alt="Kome Caves">
+
+                    <div class="tour-content">
+
+                        <span class="badge rounded-pill">Culture</span>
+
+                        <h2>Kome Caves</h2>
+
+                        <p>
+                            DISCOVER KOME CAVES –
+                            WHERE THE HISTORY, CULTURE
+                            AND TRADITIONS OF THE BASOTHO
+                            COME ALIVE!
+                        </p>
+
+                        <a class="text-link"
+                           href="contact.html?destination=Kome%20Caves">
+                            Ask about a visit →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="col-sm-6 col-lg-4 destination-item"
+                 data-category="adventure"
+                 data-name="afriski skiing snow mountain">
+
+                <article class="tour-card h-100">
+
+                    <img src="image2.jpeg"
+                         alt="Snow-covered mountain at Afriski">
+
+                    <div class="tour-content">
+
+                        <span class="badge rounded-pill">Adventure</span>
+
+                        <h2>Afriski Mountain Resort</h2>
+
+                        <p>
+                            DISCOVER AFRISKI –
+                            EXPERIENCE THE MAGIC OF SNOW,
+                            MOUNTAINS AND ADVENTURE!
+                        </p>
+
+                        <a class="text-link"
+                           href="contact.html?destination=Afriski">
+                            Ask about a visit →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="col-sm-6 col-lg-4 destination-item"
+                 data-category="culture"
+                 data-name="liphofung cultural history village">
+
+                <article class="tour-card h-100">
+
+                    <img src="liphofung.jpg"
+                         alt="Liphofung cultural heritage site">
+
+                    <div class="tour-content">
+
+                        <span class="badge rounded-pill">Culture</span>
+
+                        <h2>Liphofung</h2>
+
+                        <p>
+                            DISCOVER LIPHOFUNG –
+                            WHERE THE ANCIENT HISTORY
+                            AND CULTURE OF LESOTHO COME ALIVE!
+                        </p>
+
+                        <a class="text-link"
+                           href="contact.html?destination=Liphofung">
+                            Ask about a visit →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+        </section>
+
+        <p id="noDestinations"
+           class="alert alert-info mt-4 d-none">
+
+            No destinations match your search.
+            Try another word or category.
+
+        </p>
+
+
+        <section class="video-section mt-5">
+
+            <h2 class="section-title text-center">
+                Experience the Beauty of Lesotho
+            </h2>
+
+            <p class="section-intro text-center mb-4">
+                Explore the mountains, landscapes and unforgettable
+                scenery of the Mountain Kingdom.
+            </p>
+
+            <div class="row g-4">
+
+                <div class="col-lg-6">
+
+                    <div class="video-card">
+
+                        <video controls preload="metadata">
+                            <source src="video.mp4" type="video/mp4">
+                            Your browser does not support video.
+                        </video>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-6">
+
+                    <div class="video-card">
+
+                        <video controls preload="metadata">
+                            <source src="video1.mp4" type="video/mp4">
+                            Your browser does not support video.
+                        </video>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="soft-section mt-5">
+
+            <h2>Do You Need Somewhere to Stay?</h2>
+
+            <p>
+                Lesotho offers accomodation for every traveler. From 5-star hotels in Maseru to scenic lodges and charlets mountains. Enjoy confortable rooms, breathtaking views and warm hospitality of Basotho people wherever you stay.
+            </p>
+
+            <a href="contact.html"
+               class="btn btn-success rounded-pill px-4">
+                Contact Us
+            </a>
+
+        </section>
+
+
+    </main>
+
+
+
+    <footer class="site-footer">
+
+        <div class="container d-md-flex justify-content-between">
+
+            <p class="mb-1">
+                 2026 @ Visit the Mountain Kingdom Lesotho.
+               
+            </p>
+
+            <p class="mb-0">
+                Explore respectfully. 
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
